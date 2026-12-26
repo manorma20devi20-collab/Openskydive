@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+google-genai
+openai
+mss
+pillow
+pyautogui
+edge-tts
+psutil
+python-dotenv
+websockets
+httpx
+numpy
+scipy
+SpeechRecognition
+pydantic
+python-multipart

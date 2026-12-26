@@ -1,0 +1,57 @@
+{
+  "assistant": {
+    "name": "NEXORA",
+    "full_name": "NEXORA Autonomous Intelligence",
+    "version": "1.0.0",
+    "personality": "Advanced futuristic AI assistant"
+  },
+  "interface": {
+    "theme": "midnight",
+    "accent": "#00E5FF",
+    "secondary": "#7B2CFF",
+    "danger": "#FF1744",
+    "glow": true,
+    "animations": true,
+    "transparency": true,
+    "overdrive": false
+  },
+  "voice": {
+    "enabled": true,
+    "language": "hi-IN",
+    "voice": "hi-IN-MadhurNeural",
+    "rate": "+0%",
+    "volume": "+0%",
+    "pitch": "+0Hz",
+    "available_voices": [
+      "hi-IN-MadhurNeural",
+      "hi-IN-SwaraNeural",
+      "en-US-AndrewNeural"
+    ]
+  },
+  "ai": {
+    "vision_provider": "google",
+    "chat_provider": "groq",
+    "reasoning_provider": "openrouter",
+    "automatic_fallback": true,
+    "timeout": 35,
+    "max_retries": 2
+  },
+  "desktop": {
+    "enabled": true,
+    "screen_capture": true,
+    "visual_reticle": true,
+    "require_confirmation": true,
+    "failsafe": true,
+    "allow_file_operations": false,
+    "allow_shell_commands": false
+  },
+  "remote": {
+    "enabled": false,
+    "require_authentication": true,
+    "allow_remote_automation": false
+  },
+  "telemetry": {
+    "enabled": true,
+    "refresh_interval": 1500
+  }
+}
